@@ -8,7 +8,7 @@ spec:
   serviceAccountName: build-bot
   params:
   - name: ci-image-name
-    value: onehq.azurecr.io/{{ .Values.gem }}-ci
+    value: 226225709278.dkr.ecr.us-east-1.amazonaws.com/{{ .Values.gem }}-ci
   - name: gem-name
     value: "{{ .Values.gem }}"
   - name: publish
